@@ -1,25 +1,10 @@
-# HW6 – Updated User Stories
+# User stories
 
-**Project:** Smart Parking Platform  
-**Date:** October 15, 2026  
-**Version:** 1.2
+Smart Parking Platform · October 15, 2026 · Version 1.2
 
-## 1. Overview
+These 22 stories describe what drivers, operators and administrators need. The [45-item backlog](backlog-sprint-update.md) breaks those needs into development tasks.
 
-The Smart Parking Platform follows an Agile development approach in which project requirements are organized into user stories.
-
-Each user story describes a desired feature from the perspective of a driver, parking operator, or system administrator.
-
-The product backlog currently contains 45 items organized into four categories:
-
-- Login: 5 items
-- User and Operator UI: 15 items
-- User and Operator Backend Processes: 15 items
-- User and Operator Reporting: 10 items
-
-The following user stories represent the primary functional requirements identified in the Software Requirements Specification (SRS). They provide a requirements-level reference for maintaining the existing Trello backlog.
-
-## 2. Driver User Stories
+## Driver User Stories
 
 | ID | User Story | Priority |
 |---|---|---|
@@ -36,7 +21,7 @@ The following user stories represent the primary functional requirements identif
 | US-11 | As a driver, I want to view and download receipts so that I can maintain payment records. | High |
 | US-12 | As a driver, I want to receive parking notifications so that I can stay informed about my parking session. | Medium |
 
-## 3. Parking Operator User Stories
+## Parking Operator User Stories
 
 | ID | User Story | Priority |
 |---|---|---|
@@ -49,14 +34,14 @@ The following user stories represent the primary functional requirements identif
 | US-19 | As a parking operator, I want to generate financial reports so that I can review facility revenue. | Medium |
 | US-20 | As a parking operator, I want to export reports so that I can maintain business records. | Medium |
 
-## 4. System Administrator User Stories
+## System Administrator User Stories
 
 | ID | User Story | Priority |
 |---|---|---|
 | US-21 | As a system administrator, I want to manage user accounts so that I can maintain platform access and security. | High |
 | US-22 | As a system administrator, I want to manage user permissions so that users only access authorized functionality. | High |
 
-## 5. Sprint 1 User Stories
+## Sprint 1 User Stories
 
 Sprint 1 focuses on user and operator authentication, account creation, and initial dashboard access.
 
@@ -88,7 +73,7 @@ The following criteria are proposed for evaluating Sprint 1 work:
 - Authenticated operators can access the operator dashboard.
 - Users cannot access protected dashboard features without authentication.
 
-## 6. Requirements Traceability
+## Requirements Traceability
 
 | User Stories | Related SRS Requirements | WBS Section |
 |---|---|---|
@@ -100,18 +85,4 @@ The following criteria are proposed for evaluating Sprint 1 work:
 | US-18 to US-20 | FR-14 | 1.5 Reporting |
 | US-21 to US-22 | FR-15 | Administrative Requirements |
 
-## 7. Updates for HW6
-
-The user story documentation has been expanded to:
-
-- Organize user stories by stakeholder role.
-- Connect user stories to the updated SRS.
-- Identify high- and medium-priority requirements.
-- Establish proposed Sprint 1 acceptance criteria.
-- Provide traceability between user stories and WBS components.
-
-The 22 user stories in this document summarize major system capabilities and do not replace the 45 individual Trello backlog items.
-
-## 8. Future Maintenance
-
-User stories and acceptance criteria should be reviewed as development progresses. Changes to requirements should also be reflected in the Trello backlog, sprint plans, and SRS.
+When a story changes, update its acceptance criteria, [requirements](srs-update.md) and sprint assignment together.
