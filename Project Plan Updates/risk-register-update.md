@@ -1,16 +1,10 @@
-# HW6 – Updated Risk Register
+# Risk register
 
-**Project:** Smart Parking Platform  
-**Date:** October 15, 2026  
-**Version:** 1.2
+Smart Parking Platform · October 15, 2026 · Version 1.2
 
-## 1. Overview
+The original 12 risks retain their ratings and owners. The team added six risks after reviewing the requirements and schedule. Ratings for R13–R18 are preliminary.
 
-The Smart Parking Platform Risk Register has been reviewed as part of HW6 to ensure that potential technical, schedule, financial, and organizational risks remain adequately documented.
-
-The original register contained 12 risks. These risks have been retained, and additional proposed risks have been identified based on the updated SRS, WBS, and project management approach.
-
-## 2. Existing Risk Register
+## Original risks
 
 | ID | Risk Description | Category | Probability | Impact | Owner | Response |
 |---|---|---|---|---|---|---|
@@ -27,9 +21,7 @@ The original register contained 12 risks. These risks have been retained, and ad
 | R11 | Differences in technical experience slow development | People | Moderate | Moderate | Project Manager | Assign work based on skills |
 | R12 | Poor communication causes missed or duplicated work | People | Moderate | Major | Entire Team | Regular meetings and GitHub updates |
 
-The original risk owners and probability/impact classifications have been maintained.
-
-## 3. Additional Risks Identified for HW6
+## Additional risks
 
 | ID | Risk Description | Category | Probability | Impact | Owner | Response Strategy | Status |
 |---|---|---|---|---|---|---|---|
@@ -40,9 +32,7 @@ The original risk owners and probability/impact classifications have been mainta
 | R17 | Additional WBS activities create schedule conflicts | Schedule | Moderate | Major | Project Manager | Review dependencies and adjust planned tasks where necessary | Proposed |
 | R18 | Sensitive user or payment information is exposed | Security | Moderate | Major | Development Team | Protect sensitive data, restrict access, and perform security reviews | Proposed |
 
-## 4. Risk Prioritization
-
-The following risks warrant particular attention based on their probability, impact, or relationship to critical project requirements.
+## Review priorities
 
 | Priority | Risk IDs | Reason |
 |---|---|---|
@@ -50,43 +40,8 @@ The following risks warrant particular attention based on their probability, imp
 | Medium | R2, R7, R8, R11, R15, R16 | Moderate probability and moderate impact |
 | Monitor | R9 | Lower probability, but potentially major financial impact |
 
-These priority groups are preliminary management assessments rather than the output of a numerical risk-scoring model.
+## Weekly review
 
-## 5. Risk Monitoring Plan
+The project manager checks schedule and cost exposure with each owner, follows up on mitigation work and revises ratings when conditions change. Significant risks go into the stakeholder update.
 
-The project team will review risks during weekly project updates.
-
-The Project Manager will:
-
-- Review risks affecting upcoming milestones.
-- Track schedule and cost-related concerns.
-- Confirm whether mitigation actions are being addressed.
-- Update risk probability and impact when circumstances change.
-- Communicate significant risks in stakeholder updates.
-
-The Development Team will:
-
-- Test critical technical integrations.
-- Review authentication and payment security.
-- Monitor issues affecting system reliability.
-- Document technical risks and corrective actions.
-
-## 6. HW6 Revision Summary
-
-The original 12 risks were preserved and six additional proposed risks were identified.
-
-The new risks address:
-- Authentication and authorization security.
-- Payment processing reliability.
-- Third-party service dependencies.
-- Migration of project tracking from Trello to GitHub.
-- Schedule impacts from new WBS activities.
-- Sensitive information protection.
-
-The updated Risk Register now contains 18 identified risks. Existing ratings remain unchanged, while new risk ratings are preliminary assessments subject to future review.
-
-## 7. Status
-
-This document updates the project's risk planning baseline. It does not indicate that all mitigation activities have been completed.
-
-Risk responses and priorities should be reviewed as the project progresses.
+Developers test integrations, review account and payment controls, and record reliability issues and fixes. A listed response is a plan until the owner confirms completion.
