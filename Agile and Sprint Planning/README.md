@@ -1,10 +1,8 @@
-# HW3 - Agile and Scru,
+# Product backlog and Sprint 1
 
-## Smart Parking Platform
+The [sprint plan](../Project%20Plan%20Updates/backlog-sprint-update.md) groups the work into five sprints. The original Trello board below shows where the team started.
 
-This assignment applies Agile and Scrum concepts to the Smart Parking Platform project.
-
-### Product Backlog
+## Product backlog
 
 The product backlog was created in Trello and contains 45 backlog items divided into the following categories:
 
@@ -13,9 +11,9 @@ The product backlog was created in Trello and contains 45 backlog items divided 
 - User and Operator Backend Processes: 15 items
 - User and Operator Reporting: 10 items
 
-### Sprint 1
+## Sprint 1
 
-Sprint 1 focuses on establishing the account authentication functionality for the Smart Parking Platform.
+The first sprint covers registration, sign-in and password recovery for drivers and operators. Each role gets its own dashboard.
 
 The Sprint 1 backlog includes:
 
@@ -31,9 +29,7 @@ The Sprint 1 backlog includes:
 - User Dashboard
 - Operator Dashboard
 
-### Trello Board
-
-Screenshots of the Product Backlog and Sprint 1 planning are included below.
+## Trello board
 
 
 ![Trello backlog and Sprint 1, view 1](Screenshot%202026-09-24%20213547.png)
