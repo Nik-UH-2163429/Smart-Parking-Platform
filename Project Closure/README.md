@@ -1,9 +1,6 @@
-# HW8 – Project Closure Report
+# Project closure report
 
-**Classification:** INTERNAL – PROJECT DOCUMENTATION<br>
-**Project:** Smart Parking Platform<br>
-**Status:** Closure Report Draft<br>
-**Date:** November 5, 2026
+November 5, 2026 · Initial report
 
 ## 1. Executive Summary
 
@@ -56,13 +53,17 @@ Future teams should also conduct regular sprint reviews, maintain updated risk d
 
 A limited pilot deployment in Houston would provide an opportunity to evaluate performance, identify operational issues, and determine whether expansion into additional markets is feasible.
 
+### Pilot acceptance check
+
+Have two drivers request the last available space for the same time. Only one should receive a confirmation and a charge. The operator should see zero spaces left. After the confirmed driver cancels, the count should return to one, even if the cancellation request is repeated.
+
+The team would record the booking reference, charge and capacity changes before deciding whether to expand the pilot.
+
 ## 5. Conclusion
 
 The Smart Parking Platform project established a structured foundation for planning and managing a software development initiative. The completed project management activities demonstrated the importance of defining requirements, allocating resources, managing risks, and communicating effectively with stakeholders.
 
 Although the proposed platform requires further development and testing before deployment, the planning documentation provides a starting point for future implementation and improvement.
-
-**Document Status:** Internal draft prepared for academic project closure review.
 
 
 [Back to the project index](../README.md)
