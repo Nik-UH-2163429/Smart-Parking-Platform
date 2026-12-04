@@ -1,16 +1,10 @@
-# HW6 – Updated Work Breakdown Structure (WBS)
+# Work breakdown structure (WBS)
 
-**Project:** Smart Parking Platform  
-**Date:** October 15, 2026  
-**Version:** 1.2
+Smart Parking Platform · October 15, 2026 · Version 1.2
 
-## 1. Overview
+The six work packages below describe planned work. The [Gantt chart](../images/smart-parking-hw6-updated-gantt.png) shows where the tasks overlap.
 
-The Work Breakdown Structure (WBS) organizes the Smart Parking Platform into manageable development components. This update builds upon the original WBS and incorporates additional activities identified during the requirements and user story reviews.
-
-The project remains divided into six major work packages.
-
-## 2. Updated Work Breakdown Structure
+## Updated Work Breakdown Structure
 
 ### 1.0 Smart Parking Platform
 
@@ -78,7 +72,7 @@ The project remains divided into six major work packages.
 - 1.6.8 Security and Access Control Testing
 - 1.6.9 Deployment Verification
 
-## 3. WBS and SRS Alignment
+## WBS and SRS Alignment
 
 | WBS Section | Related Requirements | Purpose |
 |---|---|---|
@@ -89,37 +83,8 @@ The project remains divided into six major work packages.
 | 1.5 Reporting | FR-14 | Occupancy and financial reporting |
 | 1.6 Testing and Deployment | NFR-01 to NFR-08 | System validation and quality assurance |
 
-## 4. Changes Made for HW6
+## Changes to the plan
 
-The original WBS was reviewed against the updated SRS and user stories.
+The revised scope adds operator access controls, interactive maps, alerts, failed-payment handling and reporting permissions. It also includes performance and security tests and a deployment check.
 
-The following activities were added to improve requirements coverage:
-
-- Operator authentication and access control.
-- Interactive parking map functionality.
-- Parking notifications and alerts.
-- Failed payment transaction handling.
-- Administrative reporting permissions.
-- Performance and security testing.
-- Deployment verification.
-
-These additions improve traceability between project requirements and planned development activities.
-
-## 5. Project Management Considerations
-
-The updated WBS provides a basis for:
-
-- Revising the project timeline and Gantt chart.
-- Maintaining the product backlog.
-- Organizing development sprints.
-- Assigning responsibilities.
-- Reviewing project costs.
-- Identifying and managing risks.
-
-New activities should be evaluated against the existing schedule, resource availability, and cost plan before implementation.
-
-## 6. Status
-
-The WBS documentation has been revised for HW6. The listed activities represent planned project work, not confirmation that development or testing has been completed.
-
-The project schedule, backlog, and resource assignments will be reviewed separately to account for these changes.
+Review the [sprint plan](backlog-sprint-update.md), staffing and costs before committing to the additional work.
