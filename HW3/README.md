@@ -34,3 +34,18 @@ The Sprint 1 backlog includes:
 ### Trello Board
 
 Screenshots of the Product Backlog and Sprint 1 planning are included below.
+
+
+![Trello backlog and Sprint 1, view 1](Screenshot%202026-09-24%20213547.png)
+
+*Figure 1. Product backlog and Sprint 1 board, view 1 of 3.*
+
+![Trello backlog and Sprint 1, view 2](Screenshot%202026-09-24%20213708.png)
+
+*Figure 2. Product backlog and Sprint 1 board, view 2 of 3.*
+
+![Trello backlog and Sprint 1, view 3](Screenshot%202026-09-24%20213730.png)
+
+*Figure 3. Product backlog and Sprint 1 board, view 3 of 3.*
+
+[Back to the project index](../README.md)

@@ -12,20 +12,21 @@ This assignment focuses on reviewing and updating existing project management do
 
 The goal is to ensure that project requirements, schedules, resources, costs, risks, and responsibilities remain accurate and consistent with the project's current development plans.
 
-## Documents to Review
+## Updated documents
 
-- Software Requirements Specification (SRS)
-- User Stories
-- Work Breakdown Structure (WBS)
-- Project Timeline and Gantt Charts
-- Product Backlog
-- Sprint Planning and Jira/Trello Screenshots
-- Risk Register
-- Communication Plan
-- Project Roles
-- Cost Management Plan
-- RACI Matrix
+- [Backlog and sprint plan](backlog-sprint-update.md)
+- [Communication plan](communication-plan-update.md)
+- [Cost plan](cost-plan-update.md)
+- [RACI matrix](raci-matrix-update.md)
+- [Risk register](risk-register-update.md)
+- [Roles](roles-update.md)
+- [Software requirements](srs-update.md)
+- [User stories](user-stories-update.md)
+- [Work breakdown structure](wbs-update.md)
+- [Revised Gantt chart](../images/smart-parking-hw6-updated-gantt.png)
 
 ## Project Management Approach
 
 GitHub serves as the central repository for project documentation and version control. Existing project management artifacts will be reviewed and updated to maintain consistency across the Smart Parking Platform.
+
+[Back to the project index](../README.md)

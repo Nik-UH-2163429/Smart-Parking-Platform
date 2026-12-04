@@ -1,5 +1,7 @@
 # HW4 - Risk, Quality, and Communication Management
 
+[Communication plan](communication-plan.md) · [Risk register](risk-register.md)
+
 ## Smart Parking Platform
 
 In this assignment, we identify potential project risks for the Smart Parking Platform, develop a risk register, and establish a communication plan for managing the project.
@@ -33,3 +35,5 @@ In this assignment, we identify potential project risks for the Smart Parking Pl
 2. Team members may have different levels of experience with the technologies used in the project.
 3. Poor communication between team members/groups could result in duplicated or incomplete work.
 4. Disagreements about project priorities could slow development.
+
+[Back to the project index](../README.md)

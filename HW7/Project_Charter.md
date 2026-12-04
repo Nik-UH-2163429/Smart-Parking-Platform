@@ -6,7 +6,7 @@
 |---|---|
 | Project Name | Smart Parking Platform |
 | Project Type | Software Development / Academic Project |
-| Project Manager | Alex Carter (Fictional) |
+| Project Manager | Luke Filyk (Fictional) |
 | Development Methodology | Agile / Scrum |
 | Project Sponsor | Proposed Parking Facility Management / Investor (Fictional) |
 | Project Status | Academic Planning and Development |

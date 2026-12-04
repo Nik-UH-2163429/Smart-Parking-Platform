@@ -23,8 +23,8 @@ Each project activity has exactly one Accountable team member to ensure clear ow
 
 | Team Member | Role | Skill Level |
 |---|---|---|
-| Alex Carter | Project Manager (PM) | Advanced |
-| Jordan Lee | Software Developer (DEV) | Intermediate |
+| Luke Filyk | Project Manager (PM) | Advanced |
+| David Juro | Software Developer (DEV) | Intermediate |
 | Taylor Morgan | UI/UX Designer (UX) | Intermediate |
 | Casey Brooks | QA Tester (QA) | Intermediate |
 | Riley Parker | DevOps Engineer (OPS) | Advanced |
