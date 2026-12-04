@@ -1,6 +1,8 @@
-# HW7 · Charters and stakeholder analysis
+# Charters and stakeholder analysis
 
-Use the Markdown documents for current team assignments. The original PDF submissions retain earlier fictional names.
+The [power–interest grid](Stakeholder_Analysis.md#4-powerinterest-grid) shows who helps make decisions and who needs project updates.
+
+The current charters list Luke Filyk as project manager and David Juro as developer. The original PDFs use earlier names.
 
 | Document | Current version | Original PDF |
 | --- | --- | --- |
