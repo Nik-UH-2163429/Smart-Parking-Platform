@@ -1,4 +1,4 @@
-# Initial Project Vision and Scope
+# Project vision and scope
 
 ## 1. Existing Software Landscape
 
@@ -26,8 +26,7 @@ an interactive map, digital payments, notifications, and navigation integration.
 Parking operators will have access to an administrative dashboard containing
 occupancy and reporting tools.
 
-The initial project will use Houston as a pilot market while being
-designed so that the platform could later expand to other cities.
+The proposed pilot starts with one Houston garage and its existing occupancy data. Drivers would reserve capacity for a time window. The garage would assign a specific stall only if it could track individual spaces. New sensors and additional locations would need separate approval.
 
 ## 3. Draft of SRS
 Software Requirements Specification
@@ -152,9 +151,7 @@ overlap where work can be performed concurrently.
 
 ---
 
-
-
-## HW8 – Project Closure Report
+## Pilot recommendations
 
 [Read the closure report](../Project%20Closure/README.md) for achievements, limitations, lessons learned and pilot recommendations.
 
