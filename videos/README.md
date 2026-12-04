@@ -1,6 +1,6 @@
 # Stakeholder updates
 
-Each week links to its original recording page. Some recordings may require university access.
+The archive covers eight updates from Weeks 1 and 3–9. Each page links to the original recording or shared folder. Some recordings require a university account.
 
 - [Week 1](Week%201%20Stakeholder%20Update.md)
 - [Week 3](Week%203%20Stakeholder%20Update.md)
