@@ -1,17 +1,10 @@
-# Software Requirements Specification (SRS) – Updated
+# Software requirements specification (SRS)
 
-**Project:** Smart Parking Platform  
-**Version:** 1.2  
-**Date:** October 15, 2026  
-**Status:** Updated Requirements Baseline
+Smart Parking Platform · October 15, 2026 · Version 1.2
 
-## 1. Purpose
+The Houston pilot connects drivers and garage operators through web and mobile apps. Operators supply the availability and pricing information drivers use to choose a garage.
 
-The Smart Parking Platform is intended to simplify parking management by connecting drivers and parking facility operators through a centralized web and mobile platform.
-
-This document defines the software requirements needed to support user authentication, parking availability, navigation, payments, administration, and reporting.
-
-## 2. Project Scope
+## Project Scope
 
 The platform will initially target parking facilities in Houston, Texas, with the potential for future expansion into additional cities.
 
@@ -39,7 +32,7 @@ The platform will initially target parking facilities in Houston, Texas, with th
 - Maintain system access and permissions.
 - Review platform operations and reported issues.
 
-## 3. Functional Requirements
+## Functional Requirements
 
 | ID | Requirement | Priority |
 |---|---|---|
@@ -59,7 +52,7 @@ The platform will initially target parking facilities in Houston, Texas, with th
 | FR-14 | Operators shall be able to view occupancy analytics. | Medium |
 | FR-15 | Administrators shall be able to manage user accounts. | High |
 
-## 4. Non-Functional Requirements
+## Non-Functional Requirements
 
 The following requirements establish proposed quality expectations for the platform.
 
@@ -74,7 +67,7 @@ The following requirements establish proposed quality expectations for the platf
 | NFR-07 | Reliability | The platform shall handle unsuccessful transactions without recording duplicate payments. |
 | NFR-08 | Maintainability | Source code shall be documented and maintained using version control. |
 
-## 5. System Constraints and Assumptions
+## System Constraints and Assumptions
 
 ### Constraints
 - The initial pilot deployment will focus on Houston.
@@ -88,7 +81,7 @@ The following requirements establish proposed quality expectations for the platf
 - External navigation and payment services will be available when required.
 - Additional cities may be supported in future project phases.
 
-## 6. Requirements Traceability
+## Requirements Traceability
 
 The requirements will be connected to the project's Work Breakdown Structure, product backlog, and sprint planning activities.
 
@@ -101,17 +94,4 @@ The requirements will be connected to the project's Work Breakdown Structure, pr
 | Reporting | 1.5 | Occupancy and financial reporting |
 | Quality Assurance | 1.6 | Testing and deployment |
 
-## 7. Revision Summary
-
-Version 1.2 expands the original SRS outline into a more structured requirements baseline.
-
-Updates include:
-- Detailed functional requirements.
-- Proposed non-functional requirements.
-- Defined system constraints and assumptions.
-- Requirement identifiers for future tracking.
-- Traceability between requirements and the existing WBS.
-
-These changes improve documentation clarity and support future Agile planning, testing, and project monitoring.
-
-**Note:** The additional performance and availability targets are proposed planning requirements and have not yet been validated through testing.
+The response time and availability targets are proposed. The team has not measured them in a live pilot.
