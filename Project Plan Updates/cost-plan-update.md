@@ -1,29 +1,10 @@
-# HW6 – Updated Cost Management Plan
+# Cost management plan
 
-**Project:** Smart Parking Platform  
-**Date:** October 15, 2026  
-**Version:** 1.2  
-**Status:** Budget Baseline Review
+Smart Parking Platform · October 15, 2026 · Version 1.2
 
-## 1. Overview
+The estimated budget remains **$35,365** for five part-time roles over 12 working weeks. These figures are estimates for the semester project.
 
-The Smart Parking Platform Cost Management Plan has been reviewed as part of HW6 to ensure consistency with the updated Software Requirements Specification (SRS), Work Breakdown Structure (WBS), project timeline, Resource Plan, and Risk Register.
-
-The original HW5 cost estimate remains the baseline for this update. All financial figures are hypothetical and intended for academic project planning.
-
-## 2. Cost Estimation Method
-
-The project continues to use the **bottom-up cost estimation method**.
-
-Individual labor and operational expenses are estimated and combined to calculate the overall project budget.
-
-**Estimated Labor Cost = Estimated Hours × Hourly Rate**
-
-**Total Project Budget = Labor + Infrastructure + Tools + APIs + Contingency**
-
-The budget assumes a 12-week development period with five fictional team members.
-
-## 3. Updated Labor Cost Review
+## Labor
 
 | Role | Estimated Hours | Hourly Rate | Estimated Cost |
 |---|---:|---:|---:|
@@ -34,11 +15,9 @@ The budget assumes a 12-week development period with five fictional team members
 | DevOps Engineer | 72 | $45 | $3,240 |
 | **Total** | **768** | | **$31,200** |
 
-The original labor allocations have been retained because no approved changes to team size, hourly rates, or estimated hours have been identified.
+The bottom-up estimate multiplies each person’s hours by their hourly rate. The team would need to recheck those hours if the added development and testing work exceeds the original allocations.
 
-Additional WBS activities may require reallocating effort within the existing labor estimates or revising the budget if the current allocations prove insufficient.
-
-## 4. Infrastructure and Operational Expenses
+## Operating expenses
 
 | Expense | Category | Estimated Cost |
 |---|---|---:|
@@ -49,43 +28,11 @@ Additional WBS activities may require reallocating effort within the existing la
 | Domain and Configuration | OPEX | $50 |
 | **Total** | | **$950** |
 
-The original operational cost estimates remain unchanged.
+The team moved from Trello to GitHub when the trial ended. The original plan had no separate Trello charge, so the $150 license allowance stays unchanged.
 
-### Project Management Tool Update
+## Contingency and total budget
 
-The project originally used Trello for backlog management and sprint planning.
-
-Following the expiration of the Trello trial, project tracking documentation has been moved to GitHub Markdown.
-
-This transition eliminates the need to purchase a Trello subscription for the current documentation workflow.
-
-No dollar-value savings have been applied because the original Cost Management Plan did not separately identify a Trello subscription expense.
-
-The existing $150 software licensing allowance remains unchanged pending a detailed review of its included tools.
-
-## 5. Contingency Reserve
-
-The project retains its original 10% contingency reserve.
-
-**Calculation:**
-
-Labor: $31,200
-
-Non-Labor Expenses: $950
-
-Subtotal: $32,150
-
-Contingency Reserve: $32,150 × 10% = $3,215
-
-The contingency reserve is intended to address identified uncertainties including:
-
-- Unexpected infrastructure expenses.
-- Additional testing and debugging.
-- API usage increases.
-- Minor schedule delays.
-- Development rework and integration issues.
-
-## 6. Updated Project Budget
+Labor ($31,200) and operating expenses ($950) total $32,150. The 10% reserve adds **$3,215** for extra testing, integration fixes, delays or higher hosting and API costs.
 
 | Budget Category | Original Budget | HW6 Budget |
 |---|---:|---:|
@@ -94,15 +41,9 @@ The contingency reserve is intended to address identified uncertainties includin
 | Contingency Reserve | $3,215 | $3,215 |
 | **Total Project Budget** | **$35,365** | **$35,365** |
 
-**Budget Variance: $0**
+The change from the original budget is $0. Actual spending has yet to be measured.
 
-No budget adjustment has been approved or incorporated into the HW6 planning baseline.
-
-This does not establish that the expanded project scope can be completed within the existing budget; further effort estimation is required.
-
-## 7. Monthly Budgeted Cashflow
-
-The original three-month cashflow allocation has been retained.
+## Planned monthly cash flow
 
 | Category | Month 1 | Month 2 | Month 3 | Total |
 |---|---:|---:|---:|---:|
@@ -115,11 +56,7 @@ The original three-month cashflow allocation has been retained.
 | Contingency Reserve | $1,085 | $1,065 | $1,065 | $3,215 |
 | **Monthly Total** | **$11,935** | **$11,715** | **$11,715** | **$35,365** |
 
-These figures are budget allocations rather than actual recorded expenditures.
-
-## 8. Cost Implications of HW6 Updates
-
-The revised WBS identifies several development and testing activities that may affect resource requirements.
+## Potential costs of added work
 
 | Updated Activity | Potential Cost Impact | Management Response |
 |---|---|---|
@@ -132,55 +69,8 @@ The revised WBS identifies several development and testing activities that may a
 | Deployment Verification | Additional DevOps and QA effort | Review deployment resource allocation |
 | GitHub Project Tracking | Potential tool cost avoidance | Continue using existing GitHub documentation |
 
-These effects are potential cost pressures, not confirmed additional expenditures.
+## Budget decisions
 
-## 9. Cost Monitoring and Control
+Luke Filyk reviews labor hours, hosting, database costs and API use against the monthly plan. For each proposed change, he estimates the added cost and schedule impact, then checks whether the team can reassign hours or use the reserve.
 
-The Project Manager, Luke Filyk, will remain responsible for coordinating cost management activities.
-
-The following procedures will be maintained:
-
-1. Review estimated labor hours and resource utilization.
-2. Monitor hosting and database expenses.
-3. Track third-party API usage.
-4. Identify potential schedule-related cost increases.
-5. Evaluate cost implications before approving changes.
-6. Document budget revisions in GitHub.
-7. Communicate significant budget concerns through stakeholder updates.
-
-## 10. Budget Change Control
-
-Proposed budget changes should be reviewed before implementation.
-
-The review process will include:
-
-- Identifying the activity requiring additional funding.
-- Estimating additional labor or operational expenses.
-- Assessing the effects on the overall project schedule.
-- Determining whether existing resources can be reallocated.
-- Evaluating whether contingency funds are appropriate.
-- Recording approved budget revisions.
-
-No additional spending is assumed solely because a new WBS task has been identified.
-
-## 11. HW6 Revision Summary
-
-The Cost Management Plan has been reviewed against the updated project documentation.
-
-Changes include:
-
-- Confirming consistency with the updated Resource Plan.
-- Retaining the original $31,200 labor estimate.
-- Retaining the original $950 non-labor estimate.
-- Maintaining the 10% contingency reserve.
-- Documenting the transition from Trello to GitHub.
-- Identifying potential cost impacts of additional WBS activities.
-- Clarifying budget monitoring and change control procedures.
-
-## 12. Conclusion
-
-The Smart Parking Platform retains its original estimated project budget of **$35,365**, including the **$3,215 contingency reserve**.
-
-The updated Cost Management Plan provides a framework for identifying and managing future cost changes while maintaining consistency with the project's current planning documents.
-
-The budget will require reassessment if the additional development and testing activities cannot be accommodated within the original resource allocations.
+A new task does not authorize spending. Record approved changes in GitHub and flag significant cost concerns in the next stakeholder update.
