@@ -1,4 +1,4 @@
-# HW3 - Agile and Scrum
+# HW3 - Agile and Scru,
 
 ## Smart Parking Platform
 
