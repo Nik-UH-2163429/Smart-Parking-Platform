@@ -24,10 +24,10 @@ The proposed web and mobile platform helps drivers find, reserve and pay for par
 
 | Assignment | Contents |
 | --- | --- |
-| [Initial planning](Project%20Vision%20and%20Scope/README.md) | Competing products, use cases, work breakdown and draft timeline |
-| [HW3](Agile%20and%20Sprint%20Planning/README.md) | Agile backlog and Sprint 1 |
-| [HW4](Risk%20and%20Communication/README.md) | Risk identification and stakeholder communication |
-| [HW5](Resources%20and%20Budget/README.md) | Resource estimates, budget and responsibilities |
-| [HW6](Project%20Plan%20Updates/README.md) | Revisions to the project plan and schedule |
-| [HW7](Charters%20and%20Stakeholder%20Analysis/README.md) | [Project charter](Charters%20and%20Stakeholder%20Analysis/Project_Charter.md), [team charter](Charters%20and%20Stakeholder%20Analysis/Team_Charter.md) and [stakeholder analysis](Charters%20and%20Stakeholder%20Analysis/Stakeholder_Analysis.md) |
-| [HW8](Project%20Closure/README.md) | Closure report, lessons learned and pilot recommendations |
+| [Project Vision and Scope](https://github.com/Nik-UH-2163429/Smart-Parking-Platform/tree/main/Project%20Vision%20and%20Scope) | Competing products, use cases, work breakdown and draft timeline |
+| [HW3 · Agile and Sprint Planning](https://github.com/Nik-UH-2163429/Smart-Parking-Platform/tree/main/Agile%20and%20Sprint%20Planning) | Agile backlog and Sprint 1 |
+| [HW4 · Risk and Communication](https://github.com/Nik-UH-2163429/Smart-Parking-Platform/tree/main/Risk%20and%20Communication) | Risk identification and stakeholder communication |
+| [HW5 · Resources and Budget](https://github.com/Nik-UH-2163429/Smart-Parking-Platform/tree/main/Resources%20and%20Budget) | Resource estimates, budget and responsibilities |
+| [HW6 · Project Plan Updates](https://github.com/Nik-UH-2163429/Smart-Parking-Platform/tree/main/Project%20Plan%20Updates) | Revisions to the project plan and schedule |
+| [HW7 · Charters and Stakeholder Analysis](https://github.com/Nik-UH-2163429/Smart-Parking-Platform/tree/main/Charters%20and%20Stakeholder%20Analysis) | [Project charter](https://github.com/Nik-UH-2163429/Smart-Parking-Platform/blob/main/Charters%20and%20Stakeholder%20Analysis/Project_Charter.md), [team charter](https://github.com/Nik-UH-2163429/Smart-Parking-Platform/blob/main/Charters%20and%20Stakeholder%20Analysis/Team_Charter.md) and [stakeholder analysis](https://github.com/Nik-UH-2163429/Smart-Parking-Platform/blob/main/Charters%20and%20Stakeholder%20Analysis/Stakeholder_Analysis.md) |
+| [HW8 · Project Closure](https://github.com/Nik-UH-2163429/Smart-Parking-Platform/tree/main/Project%20Closure) | Closure report, lessons learned and pilot recommendations |
