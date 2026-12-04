@@ -1,12 +1,10 @@
-# HW4 - Risk, Quality, and Communication Management
+# Risk and communication
 
-[Communication plan](communication-plan.md) · [Risk register](risk-register.md)
+If a garage stops reporting occupancy, drivers could reserve parking that is no longer available. The [updated risk register](../Project%20Plan%20Updates/risk-register-update.md) assigns the data issue to the development team. The [escalation plan](../Project%20Plan%20Updates/communication-plan-update.md) explains when to involve the project manager.
 
-## Smart Parking Platform
+Original documents: [Risk register](risk-register.md) and [communication plan](communication-plan.md).
 
-In this assignment, we identify potential project risks for the Smart Parking Platform, develop a risk register, and establish a communication plan for managing the project.
-
-## Risk Identification
+## Risk identification
 
 ### Technical Risks
 
