@@ -148,7 +148,7 @@ The following Gantt chart provides a preliminary schedule for the
 development of the Smart Parking Platform. Some development activities
 overlap where work can be performed concurrently.
 
-![Smart Parking Platform Draft Gantt Chart](images/smart-parking-gantt-chart.png)
+![Smart Parking Platform Draft Gantt Chart](../images/smart-parking-gantt-chart.png)
 
 ---
 
@@ -156,4 +156,6 @@ overlap where work can be performed concurrently.
 
 ## HW8 – Project Closure Report
 
-[Read the closure report](HW8/README.md) for achievements, limitations, lessons learned and pilot recommendations.
+[Read the closure report](../Project%20Closure/README.md) for achievements, limitations, lessons learned and pilot recommendations.
+
+[Back to the project index](../README.md)
