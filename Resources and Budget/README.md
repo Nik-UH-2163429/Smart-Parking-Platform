@@ -1,17 +1,20 @@
-# HW5 — Resource & Cost Management
+# Resources and budget
 
-[Cost plan](cost-plan.md) · [RACI matrix](raci-matrix.md) · [Resource plan](resource-plan.md)
+The five project roles account for 768 hours of work. The [revised cost plan](../Project%20Plan%20Updates/cost-plan-update.md) keeps the original estimate.
 
-## Smart Parking Platform
+| Budget item | Estimate |
+| --- | ---: |
+| Labor | $31,200 |
+| Hosting, software and other services | $950 |
+| Contingency (10% of $32,150) | $3,215 |
+| **Total** | **$35,365** |
 
-This assignment presents the resource and cost management plan for the Smart Parking Platform project.
+These figures are planning estimates for the semester project.
 
-The plan includes:
+## Supporting documents
 
-1. **Roles and Resources:** Project team members, fictional names, skill levels, responsibilities, and estimated resource allocations.
-2. **Resource and Cost Plan:** Bottom-up cost estimates, labor and infrastructure expenses, contingency funding, and a monthly cashflow budget.
-3. **RACI Matrix:** Assignment of Responsible, Accountable, Consulted, and Informed roles for major project activities.
-
-All staffing rates, allocations, and financial estimates are hypothetical and are intended for academic project planning purposes.
+- [Resource plan](resource-plan.md) lists the team members and their time commitments.
+- [Cost plan](cost-plan.md) shows hourly rates and monthly spending.
+- [RACI matrix](raci-matrix.md) identifies who performs and approves each activity.
 
 [Back to the project index](../README.md)
